@@ -4,7 +4,7 @@
 
 **Applied AI Researcher · AI Engineer · Software Engineer**
 
-I build practical AI systems, research-driven software, and automation tools that connect machine learning, trustworthy evaluation, and real-world business impact.
+Build practical AI systems, research-driven software, and automation tools that connect machine learning, trustworthy evaluation, and real-world business impact.
 
 [Portfolio](https://arungharami.info) · [Google Scholar](https://scholar.google.com/citations?user=uy4i5soAAAAJ&hl=en) · [Hugging Face](https://huggingface.co/arun-gharami) · [Contact](mailto:arun_w@proton.me)
 
